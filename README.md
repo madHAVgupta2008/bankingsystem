@@ -1,4 +1,4 @@
 # bankingsystem
-this is a bank system made by cpp language
+this is a bank system made with cpp language
 <br>
 author - Madhav Gupta
